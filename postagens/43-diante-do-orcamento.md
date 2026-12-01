@@ -6,20 +6,20 @@ O dinheiro público de campanha equivale a 3,533% de tudo que a União já liqui
 
 Peguei a despesa liquidada pela União no exercício de 2026, por função, no Relatório Resumido da Execução Orçamentária publicado pelo Tesouro Nacional, e comparei com os R$ 5,54 bi de dinheiro público que chegaram às campanhas.
 
-Saneamento: 2495,188%.
-Habitação: 493,132%.
-Segurança Pública: 60,708%.
-Agricultura: 27,651%.
+Saneamento: 2495,344%.
+Habitação: 493,163%.
+Segurança Pública: 60,712%.
+Agricultura: 27,653%.
 Trabalho: 6,429%.
 
 É comparação de grandeza, e não de vasos comunicantes: são dotações distintas, e um real a menos em campanha não vira automaticamente um real a mais em hospital. O que ela mostra é a escala da escolha que a lei fez.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-11-30 15:07:10. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-01 10:21:59. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 30/11/2026 às 15:14.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 01/12/2026 às 10:32.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -42,17 +42,17 @@ O dinheiro público de campanha equivale a 3,533% de tudo que a União já liqui
 
 Peguei a despesa liquidada pela União no exercício de 2026, por função, no Relatório Resumido da Execução Orçamentária publicado pelo Tesouro Nacional, e comparei com os R$ 5,54 bi de dinheiro público que chegaram às campanhas.
 
-Saneamento: 2495,188%.
-Habitação: 493,132%.
-Segurança Pública: 60,708%.
-Agricultura: 27,651%.
+Saneamento: 2495,344%.
+Habitação: 493,163%.
+Segurança Pública: 60,712%.
+Agricultura: 27,653%.
 Trabalho: 6,429%.
 
 É comparação de grandeza, e não de vasos comunicantes: são dotações distintas, e um real a menos em campanha não vira automaticamente um real a mais em hospital. O que ela mostra é a escala da escolha que a lei fez.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-11-30 15:07:10. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 30/11/2026 às 15:14.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-01 10:21:59. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 01/12/2026 às 10:32.
 
 ## WhatsApp, mensagem curta para grupos e status
 

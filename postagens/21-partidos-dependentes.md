@@ -8,19 +8,19 @@ Somei, sigla por sigla, quanto da receita de campanha dos candidatos vem do FEFC
 
 CIDADANIA: 92,58% de R$ 45,7 mi.
 PSOL: 92,23% de R$ 139,1 mi.
-SOLIDARIEDADE: 91,23% de R$ 96,0 mi.
-PDT: 90,35% de R$ 242,6 mi.
-UNIÃO: 89,49% de R$ 677,9 mi.
-PP: 87,64% de R$ 548,2 mi.
+SOLIDARIEDADE: 91,23% de R$ 96,1 mi.
+PDT: 90,35% de R$ 242,7 mi.
+UNIÃO: 89,48% de R$ 677,9 mi.
+PP: 87,62% de R$ 548,4 mi.
 
 O recorte considera apenas siglas com mais de R$ 5 milhões declarados, para não comparar partido grande com candidatura isolada.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-11-30 15:07:10. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-01 10:21:59. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 30/11/2026 às 15:14.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 01/12/2026 às 10:32.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -45,16 +45,16 @@ Somei, sigla por sigla, quanto da receita de campanha dos candidatos vem do FEFC
 
 CIDADANIA: 92,58% de R$ 45,7 mi.
 PSOL: 92,23% de R$ 139,1 mi.
-SOLIDARIEDADE: 91,23% de R$ 96,0 mi.
-PDT: 90,35% de R$ 242,6 mi.
-UNIÃO: 89,49% de R$ 677,9 mi.
-PP: 87,64% de R$ 548,2 mi.
+SOLIDARIEDADE: 91,23% de R$ 96,1 mi.
+PDT: 90,35% de R$ 242,7 mi.
+UNIÃO: 89,48% de R$ 677,9 mi.
+PP: 87,62% de R$ 548,4 mi.
 
 O recorte considera apenas siglas com mais de R$ 5 milhões declarados, para não comparar partido grande com candidatura isolada.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-11-30 15:07:10. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 30/11/2026 às 15:14.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-01 10:21:59. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 01/12/2026 às 10:32.
 
 ## WhatsApp, mensagem curta para grupos e status
 

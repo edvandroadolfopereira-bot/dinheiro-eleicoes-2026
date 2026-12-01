@@ -2,7 +2,7 @@
 
 ## Instagram, legenda do post
 
-287 candidaturas no país se financiam apenas com dinheiro do próprio candidato.
+286 candidaturas no país se financiam apenas com dinheiro do próprio candidato.
 
 Somando o que declararam, esse grupo movimenta R$ 4,5 mi, o que é pouco diante do total, mas diz muito sobre quem entra na disputa sem estrutura partidária.
 
@@ -11,15 +11,15 @@ RJ: 39 candidaturas.
 SP: 38 candidaturas.
 MG: 25 candidaturas.
 GO: 16 candidaturas.
-RO: 15 candidaturas.
+RO: 16 candidaturas.
 PA: 14 candidaturas.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-11-30 15:07:10. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-01 10:21:59. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 30/11/2026 às 15:14.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 01/12/2026 às 10:32.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -38,7 +38,7 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 ## Facebook, texto do post
 
-287 candidaturas no país se financiam apenas com dinheiro do próprio candidato.
+286 candidaturas no país se financiam apenas com dinheiro do próprio candidato.
 
 Somando o que declararam, esse grupo movimenta R$ 4,5 mi, o que é pouco diante do total, mas diz muito sobre quem entra na disputa sem estrutura partidária.
 
@@ -47,16 +47,16 @@ RJ: 39 candidaturas.
 SP: 38 candidaturas.
 MG: 25 candidaturas.
 GO: 16 candidaturas.
-RO: 15 candidaturas.
+RO: 16 candidaturas.
 PA: 14 candidaturas.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-11-30 15:07:10. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 30/11/2026 às 15:14.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-01 10:21:59. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 01/12/2026 às 10:32.
 
 ## WhatsApp, mensagem curta para grupos e status
 
-287 candidaturas no país se financiam apenas com dinheiro do próprio candidato.
+286 candidaturas no país se financiam apenas com dinheiro do próprio candidato.
 Veja onde mais gente banca a própria campanha, sem fundo e sem doação.
 Painel completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 (EDVANDRO ADOLFO PEREIRA, perito judicial contábil)
