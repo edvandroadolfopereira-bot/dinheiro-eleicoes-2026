@@ -2,21 +2,21 @@
 
 ## Instagram, legenda do post
 
-R$ 534,8 mi das campanhas de 2026 foram para empresas com sócio no exterior.
+R$ 534,9 mi das campanhas de 2026 foram para empresas com sócio no exterior.
 
 O critério é medido, e não suposto: sócio com país estrangeiro, ou qualificado como domiciliado no exterior, no cadastro do CNPJ na Receita Federal.
 
-Facebook Servicos Online Do Brasil Ltda.: R$ 528,9 mi, sócio em Estados Unidos.
+Facebook Servicos Online Do Brasil Ltda.: R$ 529,0 mi, sócio em Estados Unidos.
 Joyo Tecnologia Brasil Ltda.: R$ 5,9 mi, sócio em Cingapura.
 
 Limite que anda junto: ausência de sócio estrangeiro no cadastro não prova capital nacional, porque grupo estrangeiro que controla por holding brasileira aparece como sócio brasileiro.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-02 03:04:29. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-02 09:05:58. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 02/12/2026 às 03:12.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 02/12/2026 às 09:12.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -35,22 +35,22 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 ## Facebook, texto do post
 
-R$ 534,8 mi das campanhas de 2026 foram para empresas com sócio no exterior.
+R$ 534,9 mi das campanhas de 2026 foram para empresas com sócio no exterior.
 
 O critério é medido, e não suposto: sócio com país estrangeiro, ou qualificado como domiciliado no exterior, no cadastro do CNPJ na Receita Federal.
 
-Facebook Servicos Online Do Brasil Ltda.: R$ 528,9 mi, sócio em Estados Unidos.
+Facebook Servicos Online Do Brasil Ltda.: R$ 529,0 mi, sócio em Estados Unidos.
 Joyo Tecnologia Brasil Ltda.: R$ 5,9 mi, sócio em Cingapura.
 
 Limite que anda junto: ausência de sócio estrangeiro no cadastro não prova capital nacional, porque grupo estrangeiro que controla por holding brasileira aparece como sócio brasileiro.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-02 03:04:29. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 02/12/2026 às 03:12.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-02 09:05:58. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 02/12/2026 às 09:12.
 
 ## WhatsApp, mensagem curta para grupos e status
 
-R$ 534,8 mi das campanhas de 2026 foram para empresas com sócio no exterior.
-R$ 534,8 mi de dinheiro de campanha para empresa com sócio no exterior.
+R$ 534,9 mi das campanhas de 2026 foram para empresas com sócio no exterior.
+R$ 534,9 mi de dinheiro de campanha para empresa com sócio no exterior.
 Painel completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 (EDVANDRO ADOLFO PEREIRA, perito judicial contábil)
