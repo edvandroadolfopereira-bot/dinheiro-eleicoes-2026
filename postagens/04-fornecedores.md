@@ -8,12 +8,12 @@ Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou 19,03% de tudo que as campa
 
 O primeiro colocado atendeu 8.368 candidatos.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-01 15:22:14. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-01 21:12:35. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 01/12/2026 às 15:29.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 01/12/2026 às 21:21.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -40,7 +40,7 @@ O primeiro colocado atendeu 8.368 candidatos.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-01 15:22:14. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 01/12/2026 às 15:29.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-01 21:12:35. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 01/12/2026 às 21:21.
 
 ## WhatsApp, mensagem curta para grupos e status
 
