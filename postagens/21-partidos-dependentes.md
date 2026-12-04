@@ -2,25 +2,25 @@
 
 ## Instagram, legenda do post
 
-Em CIDADANIA, 92,58% de toda a receita de campanha é dinheiro público.
+Em CIDADANIA, 92,60% de toda a receita de campanha é dinheiro público.
 
 Somei, sigla por sigla, quanto da receita de campanha dos candidatos vem do FEFC e do Fundo Partidário.
 
-CIDADANIA: 92,58% de R$ 45,7 mi.
+CIDADANIA: 92,60% de R$ 45,8 mi.
 PSOL: 92,22% de R$ 139,1 mi.
-SOLIDARIEDADE: 91,23% de R$ 96,1 mi.
+SOLIDARIEDADE: 91,19% de R$ 96,1 mi.
 PDT: 90,35% de R$ 242,7 mi.
-UNIÃO: 89,46% de R$ 678,0 mi.
+UNIÃO: 89,46% de R$ 678,1 mi.
 PP: 87,62% de R$ 548,4 mi.
 
 O recorte considera apenas siglas com mais de R$ 5 milhões declarados, para não comparar partido grande com candidatura isolada.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-03 21:07:53. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-04 09:06:10. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 03/12/2026 às 21:14.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 04/12/2026 às 09:12.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -39,26 +39,26 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 ## Facebook, texto do post
 
-Em CIDADANIA, 92,58% de toda a receita de campanha é dinheiro público.
+Em CIDADANIA, 92,60% de toda a receita de campanha é dinheiro público.
 
 Somei, sigla por sigla, quanto da receita de campanha dos candidatos vem do FEFC e do Fundo Partidário.
 
-CIDADANIA: 92,58% de R$ 45,7 mi.
+CIDADANIA: 92,60% de R$ 45,8 mi.
 PSOL: 92,22% de R$ 139,1 mi.
-SOLIDARIEDADE: 91,23% de R$ 96,1 mi.
+SOLIDARIEDADE: 91,19% de R$ 96,1 mi.
 PDT: 90,35% de R$ 242,7 mi.
-UNIÃO: 89,46% de R$ 678,0 mi.
+UNIÃO: 89,46% de R$ 678,1 mi.
 PP: 87,62% de R$ 548,4 mi.
 
 O recorte considera apenas siglas com mais de R$ 5 milhões declarados, para não comparar partido grande com candidatura isolada.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-03 21:07:53. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 03/12/2026 às 21:14.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-04 09:06:10. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 04/12/2026 às 09:12.
 
 ## WhatsApp, mensagem curta para grupos e status
 
-Em CIDADANIA, 92,58% de toda a receita de campanha é dinheiro público.
+Em CIDADANIA, 92,60% de toda a receita de campanha é dinheiro público.
 Veja quanto da receita de cada partido é dinheiro público.
 Painel completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 (EDVANDRO ADOLFO PEREIRA, perito judicial contábil)

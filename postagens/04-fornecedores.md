@@ -2,18 +2,18 @@
 
 ## Instagram, legenda do post
 
-O maior fornecedor das eleições de 2026 é Facebook Servicos Online Do Brasil Ltda., com R$ 529,0 mi contratados.
+O maior fornecedor das eleições de 2026 é Facebook Servicos Online Do Brasil Ltda., com R$ 529,2 mi contratados.
 
-Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou 19,02% de tudo que as campanhas contrataram, entre 925.406 fornecedores no país.
+Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou 19,02% de tudo que as campanhas contrataram, entre 925.711 fornecedores no país.
 
-O primeiro colocado atendeu 8.375 candidatos.
+O primeiro colocado atendeu 8.378 candidatos.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-03 21:07:53. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-04 09:06:10. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 03/12/2026 às 21:14.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 04/12/2026 às 09:12.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -32,19 +32,19 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 ## Facebook, texto do post
 
-O maior fornecedor das eleições de 2026 é Facebook Servicos Online Do Brasil Ltda., com R$ 529,0 mi contratados.
+O maior fornecedor das eleições de 2026 é Facebook Servicos Online Do Brasil Ltda., com R$ 529,2 mi contratados.
 
-Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou 19,02% de tudo que as campanhas contrataram, entre 925.406 fornecedores no país.
+Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou 19,02% de tudo que as campanhas contrataram, entre 925.711 fornecedores no país.
 
-O primeiro colocado atendeu 8.375 candidatos.
+O primeiro colocado atendeu 8.378 candidatos.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-03 21:07:53. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 03/12/2026 às 21:14.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-04 09:06:10. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 04/12/2026 às 09:12.
 
 ## WhatsApp, mensagem curta para grupos e status
 
-O maior fornecedor das eleições de 2026 é Facebook Servicos Online Do Brasil Ltda., com R$ 529,0 mi contratados.
+O maior fornecedor das eleições de 2026 é Facebook Servicos Online Do Brasil Ltda., com R$ 529,2 mi contratados.
 100 fornecedores ficam com 19,02% de tudo que foi contratado.
 Painel completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 (EDVANDRO ADOLFO PEREIRA, perito judicial contábil)

@@ -2,24 +2,24 @@
 
 ## Instagram, legenda do post
 
-Metade dos fornecedores de campanha recebeu até R$ 1.500,00. A média é R$ 7.255,50.
+Metade dos fornecedores de campanha recebeu até R$ 1.500,00. A média é R$ 7.255,03.
 
 Distribuí os fornecedores por faixa de valor recebido. A diferença entre a mediana e a média é a marca aritmética da concentração: poucos gigantes puxam a média para cima enquanto a maioria recebe pouco.
 
-ate 1 mil: 276.366 fornecedores, R$ 159,4 mi.
-de 1 mil a 10 mil: 587.090 fornecedores, R$ 1,45 bi.
-de 10 mil a 100 mil: 54.784 fornecedores, R$ 1,25 bi.
-de 100 mil a 1 milhao: 6.570 fornecedores, R$ 1,77 bi.
+ate 1 mil: 276.578 fornecedores, R$ 159,4 mi.
+de 1 mil a 10 mil: 587.154 fornecedores, R$ 1,45 bi.
+de 10 mil a 100 mil: 54.811 fornecedores, R$ 1,25 bi.
+de 100 mil a 1 milhao: 6.572 fornecedores, R$ 1,77 bi.
 acima de 1 milhao: 596 fornecedores, R$ 2,08 bi.
 
 Pessoas físicas receberam R$ 2,05 bi e empresas R$ 4,67 bi.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-03 21:07:53. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-04 09:06:10. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 03/12/2026 às 21:14.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 04/12/2026 às 09:12.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -38,25 +38,25 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 ## Facebook, texto do post
 
-Metade dos fornecedores de campanha recebeu até R$ 1.500,00. A média é R$ 7.255,50.
+Metade dos fornecedores de campanha recebeu até R$ 1.500,00. A média é R$ 7.255,03.
 
 Distribuí os fornecedores por faixa de valor recebido. A diferença entre a mediana e a média é a marca aritmética da concentração: poucos gigantes puxam a média para cima enquanto a maioria recebe pouco.
 
-ate 1 mil: 276.366 fornecedores, R$ 159,4 mi.
-de 1 mil a 10 mil: 587.090 fornecedores, R$ 1,45 bi.
-de 10 mil a 100 mil: 54.784 fornecedores, R$ 1,25 bi.
-de 100 mil a 1 milhao: 6.570 fornecedores, R$ 1,77 bi.
+ate 1 mil: 276.578 fornecedores, R$ 159,4 mi.
+de 1 mil a 10 mil: 587.154 fornecedores, R$ 1,45 bi.
+de 10 mil a 100 mil: 54.811 fornecedores, R$ 1,25 bi.
+de 100 mil a 1 milhao: 6.572 fornecedores, R$ 1,77 bi.
 acima de 1 milhao: 596 fornecedores, R$ 2,08 bi.
 
 Pessoas físicas receberam R$ 2,05 bi e empresas R$ 4,67 bi.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-03 21:07:53. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 03/12/2026 às 21:14.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-04 09:06:10. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 04/12/2026 às 09:12.
 
 ## WhatsApp, mensagem curta para grupos e status
 
-Metade dos fornecedores de campanha recebeu até R$ 1.500,00. A média é R$ 7.255,50.
+Metade dos fornecedores de campanha recebeu até R$ 1.500,00. A média é R$ 7.255,03.
 Metade dos fornecedores de campanha recebeu muito pouco. Veja a distribuição.
 Painel completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 (EDVANDRO ADOLFO PEREIRA, perito judicial contábil)
