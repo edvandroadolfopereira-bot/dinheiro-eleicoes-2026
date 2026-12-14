@@ -2,24 +2,24 @@
 
 ## Instagram, legenda do post
 
-Em RR, cada eleitor apto carrega R$ 248,45 de verba pública de campanha.
+Em RR, cada eleitor apto carrega R$ 248,49 de verba pública de campanha.
 
 O mesmo mapa, agora dividido pelo eleitorado apto de cada estado, que é quem de fato vota.
 
-RR: R$ 248,45 por eleitor.
+RR: R$ 248,49 por eleitor.
 AP: R$ 190,33 por eleitor.
-AC: R$ 161,45 por eleitor.
-RO: R$ 92,38 por eleitor.
+AC: R$ 161,42 por eleitor.
+RO: R$ 92,46 por eleitor.
 TO: R$ 86,00 por eleitor.
 
 A média nacional é R$ 35,19. No topo aparecem as unidades de menor eleitorado, porque o rateio dos fundos não segue o número de eleitores.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-04 15:07:32. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-14 08:27:49. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 04/12/2026 às 15:14.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 14/12/2026 às 09:11.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -38,25 +38,25 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 ## Facebook, texto do post
 
-Em RR, cada eleitor apto carrega R$ 248,45 de verba pública de campanha.
+Em RR, cada eleitor apto carrega R$ 248,49 de verba pública de campanha.
 
 O mesmo mapa, agora dividido pelo eleitorado apto de cada estado, que é quem de fato vota.
 
-RR: R$ 248,45 por eleitor.
+RR: R$ 248,49 por eleitor.
 AP: R$ 190,33 por eleitor.
-AC: R$ 161,45 por eleitor.
-RO: R$ 92,38 por eleitor.
+AC: R$ 161,42 por eleitor.
+RO: R$ 92,46 por eleitor.
 TO: R$ 86,00 por eleitor.
 
 A média nacional é R$ 35,19. No topo aparecem as unidades de menor eleitorado, porque o rateio dos fundos não segue o número de eleitores.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-04 15:07:32. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 04/12/2026 às 15:14.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-14 08:27:49. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 14/12/2026 às 09:11.
 
 ## WhatsApp, mensagem curta para grupos e status
 
-Em RR, cada eleitor apto carrega R$ 248,45 de verba pública de campanha.
+Em RR, cada eleitor apto carrega R$ 248,49 de verba pública de campanha.
 Quanto de dinheiro público de campanha cabe a cada eleitor no seu estado.
 Painel completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 (EDVANDRO ADOLFO PEREIRA, perito judicial contábil)
