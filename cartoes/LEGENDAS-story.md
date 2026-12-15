@@ -1,6 +1,6 @@
 # Legendas prontas para a postagem
 
-Extracao do TSE: 2026-12-15 15:04:30 | Publicado em: 15/12/2026 as 15:11 | Autoria: EDVANDRO ADOLFO PEREIRA
+Extracao do TSE: 2026-12-15 15:36:53 | Publicado em: 15/12/2026 as 15:45 | Autoria: EDVANDRO ADOLFO PEREIRA
 
 ## Legenda do carrossel
 
@@ -10,24 +10,24 @@ Pela visao de um perito judicial contabil
 De cada R$ 100 que entraram nas campanhas deste ano, R$ 78,77 sairam do
 bolso do contribuinte. Veja quem recebe.
 
-As campanhas declararam R$ 7.033.454.711,84 de receita ate 2026-12-13.
+As campanhas declararam R$ 7.034.480.801,38 de receita ate 2026-12-15.
 Desse total, R$ 5,54 bi (78,77%) e dinheiro publico: FEFC
-R$ 4,92 bi (69,95%) mais Fundo Partidario R$ 620,9 mi
+R$ 4,92 bi (69,94%) mais Fundo Partidario R$ 621,3 mi
 (8,83%).
 
-Doacao de pessoa fisica: R$ 854,6 mi (12,15%).
+Doacao de pessoa fisica: R$ 854,8 mi (12,15%).
 Recurso do proprio candidato: R$ 209,9 mi (2,98%).
 
 Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou
 19,00% de tudo que foi contratado.
 
 Fonte: Tribunal Superior Eleitoral, dados abertos das Eleicoes Gerais de 2026, extracao de
-2026-12-15 15:04:30. A prestacao de contas e parcial e muda todo dia.
+2026-12-15 15:36:53. A prestacao de contas e parcial e muda todo dia.
 
 Dados completos para baixar: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
 Levantamento, apuracao e organizacao: EDVANDRO ADOLFO PEREIRA, perito judicial contabil.
-Publicado em 15/12/2026 as 15:11. @edvandroadolfo | @gruponomos
+Publicado em 15/12/2026 as 15:45. @edvandroadolfo | @gruponomos
 
 #eleicoes2026 #transparencia #dadosabertos #contaspublicas #fundoeleitoral #TSE
 #jornalismodedados #fiscalizacao #democracia #dinheiropublico
