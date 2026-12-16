@@ -2,27 +2,27 @@
 
 ## Instagram, legenda do post
 
-FACEBOOK SERVICOS ONLINE DO BRASIL LTD recebeu R$ 530,9 mi, sozinha 11,3516% de tudo que as campanhas contrataram com empresas.
+FACEBOOK SERVICOS ONLINE DO BRASIL LTD recebeu R$ 531,1 mi, sozinha 11,352% de tudo que as campanhas contrataram com empresas.
 
-São 80.111 empresas contratadas pelas campanhas, que somam R$ 4,68 bi. As cem maiores ficam com a maior parte disso.
+São 80.160 empresas contratadas pelas campanhas, que somam R$ 4,68 bi. As cem maiores ficam com a maior parte disso.
 
-1º FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.: R$ 530,9 mi, 11,3516%.
-2º DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S: R$ 140,7 mi, 3,0087%.
-3º DELTA3 COMUNICACAO E PROJETOS LTDA: R$ 41,0 mi, 0,8767%.
-4º F.A.R.O PROPAGANDA E PUBLICIDADE LTDA: R$ 23,9 mi, 0,5121%.
-5º EBANX PAGAMENTOS LTDA: R$ 17,8 mi, 0,3808%.
-6º EPOS BRASIL ESTRATEGIA, COMUNICACAO E TE: R$ 17,6 mi, 0,3763%.
+1º FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.: R$ 531,1 mi, 11,352%.
+2º DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S: R$ 140,6 mi, 3,0055%.
+3º DELTA3 COMUNICACAO E PROJETOS LTDA: R$ 41,0 mi, 0,8764%.
+4º F.A.R.O PROPAGANDA E PUBLICIDADE LTDA: R$ 23,9 mi, 0,512%.
+5º EBANX PAGAMENTOS LTDA: R$ 17,8 mi, 0,3807%.
+6º EPOS BRASIL ESTRATEGIA, COMUNICACAO E TE: R$ 17,6 mi, 0,3762%.
 
 Entre as cem maiores, 2 têm sócio no exterior, conferido no quadro societário do cadastro da Receita Federal.
 
 O valor é o CONTRATADO pelas campanhas, que nem sempre já foi pago.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-15 15:36:53. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 10:41:03. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 15/12/2026 às 15:45.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 10:50.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -41,16 +41,16 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 ## Facebook, texto do post
 
-FACEBOOK SERVICOS ONLINE DO BRASIL LTD recebeu R$ 530,9 mi, sozinha 11,3516% de tudo que as campanhas contrataram com empresas.
+FACEBOOK SERVICOS ONLINE DO BRASIL LTD recebeu R$ 531,1 mi, sozinha 11,352% de tudo que as campanhas contrataram com empresas.
 
-São 80.111 empresas contratadas pelas campanhas, que somam R$ 4,68 bi. As cem maiores ficam com a maior parte disso.
+São 80.160 empresas contratadas pelas campanhas, que somam R$ 4,68 bi. As cem maiores ficam com a maior parte disso.
 
-1º FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.: R$ 530,9 mi, 11,3516%.
-2º DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S: R$ 140,7 mi, 3,0087%.
-3º DELTA3 COMUNICACAO E PROJETOS LTDA: R$ 41,0 mi, 0,8767%.
-4º F.A.R.O PROPAGANDA E PUBLICIDADE LTDA: R$ 23,9 mi, 0,5121%.
-5º EBANX PAGAMENTOS LTDA: R$ 17,8 mi, 0,3808%.
-6º EPOS BRASIL ESTRATEGIA, COMUNICACAO E TE: R$ 17,6 mi, 0,3763%.
+1º FACEBOOK SERVICOS ONLINE DO BRASIL LTDA.: R$ 531,1 mi, 11,352%.
+2º DLOCAL BRASIL INSTITUICAO DE PAGAMENTO S: R$ 140,6 mi, 3,0055%.
+3º DELTA3 COMUNICACAO E PROJETOS LTDA: R$ 41,0 mi, 0,8764%.
+4º F.A.R.O PROPAGANDA E PUBLICIDADE LTDA: R$ 23,9 mi, 0,512%.
+5º EBANX PAGAMENTOS LTDA: R$ 17,8 mi, 0,3807%.
+6º EPOS BRASIL ESTRATEGIA, COMUNICACAO E TE: R$ 17,6 mi, 0,3762%.
 
 Entre as cem maiores, 2 têm sócio no exterior, conferido no quadro societário do cadastro da Receita Federal.
 
@@ -58,11 +58,11 @@ O valor é o CONTRATADO pelas campanhas, que nem sempre já foi pago.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-15 15:36:53. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 15/12/2026 às 15:45.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 10:41:03. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 10:50.
 
 ## WhatsApp, mensagem curta para grupos e status
 
-FACEBOOK SERVICOS ONLINE DO BRASIL LTD recebeu R$ 530,9 mi, sozinha 11,3516% de tudo que as campanhas contrataram com empresas.
+FACEBOOK SERVICOS ONLINE DO BRASIL LTD recebeu R$ 531,1 mi, sozinha 11,352% de tudo que as campanhas contrataram com empresas.
 As empresas que mais receberam dinheiro de campanha em 2026.
 Painel completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 (EDVANDRO ADOLFO PEREIRA, perito judicial contábil)

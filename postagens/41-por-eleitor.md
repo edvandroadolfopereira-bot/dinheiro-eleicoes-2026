@@ -8,16 +8,16 @@ Habitante não vota. O denominador que mede peso eleitoral é o eleitor, e ele a
 
 O país tem 157.442.201 eleitores aptos nas 27 unidades da federação, mais 918.727 no exterior. Isso é 73,5% da população.
 
-Dividindo a receita declarada por esse eleitorado, dá R$ 44,68 por eleitor, dos quais R$ 35,19 de dinheiro público.
+Dividindo a receita declarada por esse eleitorado, dá R$ 44,68 por eleitor, dos quais R$ 35,20 de dinheiro público.
 
 Os estados onde cada voto custa mais caro:
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-15 15:36:53. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 10:41:03. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 15/12/2026 às 15:45.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 10:50.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -42,13 +42,13 @@ Habitante não vota. O denominador que mede peso eleitoral é o eleitor, e ele a
 
 O país tem 157.442.201 eleitores aptos nas 27 unidades da federação, mais 918.727 no exterior. Isso é 73,5% da população.
 
-Dividindo a receita declarada por esse eleitorado, dá R$ 44,68 por eleitor, dos quais R$ 35,19 de dinheiro público.
+Dividindo a receita declarada por esse eleitorado, dá R$ 44,68 por eleitor, dos quais R$ 35,20 de dinheiro público.
 
 Os estados onde cada voto custa mais caro:
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-15 15:36:53. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 15/12/2026 às 15:45.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 10:41:03. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 10:50.
 
 ## WhatsApp, mensagem curta para grupos e status
 
