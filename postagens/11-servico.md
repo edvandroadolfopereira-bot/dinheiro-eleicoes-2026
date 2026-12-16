@@ -8,12 +8,12 @@ Faço perícia contábil judicial e assistência técnica: memória de cálculo 
 
 Atendimento técnico, sem vínculo com candidatura, partido ou campanha.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 10:41:03. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 15:05:50. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 10:50.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 15:12.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -40,7 +40,7 @@ Atendimento técnico, sem vínculo com candidatura, partido ou campanha.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 10:41:03. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 10:50.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 15:05:50. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 15:12.
 
 ## WhatsApp, mensagem curta para grupos e status
 
