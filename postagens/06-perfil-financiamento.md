@@ -2,25 +2,25 @@
 
 ## Instagram, legenda do post
 
-6.468 candidaturas vivem apenas de recurso partidário e fundo público.
+6.462 candidaturas vivem apenas de recurso partidário e fundo público.
 
 Cada candidatura foi classificada pela fonte do dinheiro dela.
 
-Misto: 10.455 candidaturas, R$ 6,13 bi.
-Só recurso partidário e fundo público: 6.468 candidaturas, R$ 874,5 mi.
+Misto: 10.462 candidaturas, R$ 6,13 bi.
+Só recurso partidário e fundo público: 6.462 candidaturas, R$ 873,1 mi.
 Só doação de pessoa física: 535 candidaturas, R$ 24,8 mi.
-Só recurso próprio: 286 candidaturas, R$ 4,6 mi.
+Só recurso próprio: 285 candidaturas, R$ 4,6 mi.
 Outras origens: 200 candidaturas, R$ 2,6 mi.
 Sem receita declarada: 3.045 candidaturas, R$ 0,00.
 
 Sem receita declarada não é o mesmo que autofinanciado: é quem ainda não declarou nada.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 16:32:22. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-17 09:06:36. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 16:38.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 17/12/2026 às 09:12.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -39,14 +39,14 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 ## Facebook, texto do post
 
-6.468 candidaturas vivem apenas de recurso partidário e fundo público.
+6.462 candidaturas vivem apenas de recurso partidário e fundo público.
 
 Cada candidatura foi classificada pela fonte do dinheiro dela.
 
-Misto: 10.455 candidaturas, R$ 6,13 bi.
-Só recurso partidário e fundo público: 6.468 candidaturas, R$ 874,5 mi.
+Misto: 10.462 candidaturas, R$ 6,13 bi.
+Só recurso partidário e fundo público: 6.462 candidaturas, R$ 873,1 mi.
 Só doação de pessoa física: 535 candidaturas, R$ 24,8 mi.
-Só recurso próprio: 286 candidaturas, R$ 4,6 mi.
+Só recurso próprio: 285 candidaturas, R$ 4,6 mi.
 Outras origens: 200 candidaturas, R$ 2,6 mi.
 Sem receita declarada: 3.045 candidaturas, R$ 0,00.
 
@@ -54,11 +54,11 @@ Sem receita declarada não é o mesmo que autofinanciado: é quem ainda não dec
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 16:32:22. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 16:38.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-17 09:06:36. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 17/12/2026 às 09:12.
 
 ## WhatsApp, mensagem curta para grupos e status
 
-6.468 candidaturas vivem apenas de recurso partidário e fundo público.
+6.462 candidaturas vivem apenas de recurso partidário e fundo público.
 Veja quantos candidatos vivem só de fundo público e quantos pagam do próprio bolso.
 Painel completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 (EDVANDRO ADOLFO PEREIRA, perito judicial contábil)

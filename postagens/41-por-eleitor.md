@@ -2,22 +2,22 @@
 
 ## Instagram, legenda do post
 
-São R$ 44,68 de campanha por eleitor apto no Brasil.
+São R$ 44,69 de campanha por eleitor apto no Brasil.
 
 Habitante não vota. O denominador que mede peso eleitoral é o eleitor, e ele acaba de entrar na base.
 
 O país tem 157.442.201 eleitores aptos nas 27 unidades da federação, mais 918.727 no exterior. Isso é 73,5% da população.
 
-Dividindo a receita declarada por esse eleitorado, dá R$ 44,68 por eleitor, dos quais R$ 35,20 de dinheiro público.
+Dividindo a receita declarada por esse eleitorado, dá R$ 44,69 por eleitor, dos quais R$ 35,20 de dinheiro público.
 
 Os estados onde cada voto custa mais caro:
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 16:32:22. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-17 09:06:36. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 16:38.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 17/12/2026 às 09:12.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -36,23 +36,23 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 ## Facebook, texto do post
 
-São R$ 44,68 de campanha por eleitor apto no Brasil.
+São R$ 44,69 de campanha por eleitor apto no Brasil.
 
 Habitante não vota. O denominador que mede peso eleitoral é o eleitor, e ele acaba de entrar na base.
 
 O país tem 157.442.201 eleitores aptos nas 27 unidades da federação, mais 918.727 no exterior. Isso é 73,5% da população.
 
-Dividindo a receita declarada por esse eleitorado, dá R$ 44,68 por eleitor, dos quais R$ 35,20 de dinheiro público.
+Dividindo a receita declarada por esse eleitorado, dá R$ 44,69 por eleitor, dos quais R$ 35,20 de dinheiro público.
 
 Os estados onde cada voto custa mais caro:
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-16 16:32:22. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 16/12/2026 às 16:38.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-17 09:06:36. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 17/12/2026 às 09:12.
 
 ## WhatsApp, mensagem curta para grupos e status
 
-São R$ 44,68 de campanha por eleitor apto no Brasil.
-R$ 44,68 de campanha por eleitor. Veja o seu estado.
+São R$ 44,69 de campanha por eleitor apto no Brasil.
+R$ 44,69 de campanha por eleitor. Veja o seu estado.
 Painel completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 (EDVANDRO ADOLFO PEREIRA, perito judicial contábil)
