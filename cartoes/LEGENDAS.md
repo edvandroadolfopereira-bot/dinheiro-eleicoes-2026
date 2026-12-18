@@ -1,6 +1,6 @@
 # Legendas prontas para a postagem
 
-Extracao do TSE: 2026-12-17 15:06:39 | Publicado em: 17/12/2026 as 15:12 | Autoria: EDVANDRO ADOLFO PEREIRA
+Extracao do TSE: 2026-12-18 03:25:15 | Publicado em: 18/12/2026 as 03:31 | Autoria: EDVANDRO ADOLFO PEREIRA
 
 ## Legenda do carrossel
 
@@ -22,12 +22,12 @@ Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou
 19,00% de tudo que foi contratado.
 
 Fonte: Tribunal Superior Eleitoral, dados abertos das Eleicoes Gerais de 2026, extracao de
-2026-12-17 15:06:39. A prestacao de contas e parcial e muda todo dia.
+2026-12-18 03:25:15. A prestacao de contas e parcial e muda todo dia.
 
 Dados completos para baixar: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
 Levantamento, apuracao e organizacao: EDVANDRO ADOLFO PEREIRA, perito judicial contabil.
-Publicado em 17/12/2026 as 15:12. @edvandroadolfo | @gruponomos
+Publicado em 18/12/2026 as 03:31. @edvandroadolfo | @gruponomos
 
 #eleicoes2026 #transparencia #dadosabertos #contaspublicas #fundoeleitoral #TSE
 #jornalismodedados #fiscalizacao #democracia #dinheiropublico
