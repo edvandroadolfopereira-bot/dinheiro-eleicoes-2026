@@ -2,18 +2,18 @@
 
 ## Instagram, legenda do post
 
-2.612 candidaturas declararam receita sem um real do FEFC ou do Fundo Partidário.
+2.613 candidaturas declararam receita sem um real do FEFC ou do Fundo Partidário.
 
 Esse grupo movimenta R$ 245,9 mi, ou 3,50% do dinheiro de campanha do país.
 
-A maior parte vem de doação de pessoa física. Outras 3.045 candidaturas não declararam receita alguma, e isso não é autofinanciamento: é ausência de declaração, inclusive de vice e suplente, que não prestam conta própria.
+A maior parte vem de doação de pessoa física. Outras 3.041 candidaturas não declararam receita alguma, e isso não é autofinanciamento: é ausência de declaração, inclusive de vice e suplente, que não prestam conta própria.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-18 03:25:15. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-18 09:06:58. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 18/12/2026 às 03:31.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 18/12/2026 às 09:14.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -32,19 +32,19 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 ## Facebook, texto do post
 
-2.612 candidaturas declararam receita sem um real do FEFC ou do Fundo Partidário.
+2.613 candidaturas declararam receita sem um real do FEFC ou do Fundo Partidário.
 
 Esse grupo movimenta R$ 245,9 mi, ou 3,50% do dinheiro de campanha do país.
 
-A maior parte vem de doação de pessoa física. Outras 3.045 candidaturas não declararam receita alguma, e isso não é autofinanciamento: é ausência de declaração, inclusive de vice e suplente, que não prestam conta própria.
+A maior parte vem de doação de pessoa física. Outras 3.041 candidaturas não declararam receita alguma, e isso não é autofinanciamento: é ausência de declaração, inclusive de vice e suplente, que não prestam conta própria.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-18 03:25:15. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 18/12/2026 às 03:31.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-18 09:06:58. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 18/12/2026 às 09:14.
 
 ## WhatsApp, mensagem curta para grupos e status
 
-2.612 candidaturas declararam receita sem um real do FEFC ou do Fundo Partidário.
-2.612 candidaturas correm sem fundo público.
+2.613 candidaturas declararam receita sem um real do FEFC ou do Fundo Partidário.
+2.613 candidaturas correm sem fundo público.
 Painel completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 (EDVANDRO ADOLFO PEREIRA, perito judicial contábil)

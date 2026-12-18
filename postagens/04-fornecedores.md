@@ -4,16 +4,16 @@
 
 O maior fornecedor das eleições de 2026 é Facebook Servicos Online Do Brasil Ltda., com R$ 531,2 mi contratados.
 
-Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou 19,00% de tudo que as campanhas contrataram, entre 931.333 fornecedores no país.
+Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou 19,00% de tudo que as campanhas contrataram, entre 932.009 fornecedores no país.
 
-O primeiro colocado atendeu 8.418 candidatos.
+O primeiro colocado atendeu 8.424 candidatos.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-18 03:25:15. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-18 09:06:58. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 18/12/2026 às 03:31.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 18/12/2026 às 09:14.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -34,13 +34,13 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 O maior fornecedor das eleições de 2026 é Facebook Servicos Online Do Brasil Ltda., com R$ 531,2 mi contratados.
 
-Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou 19,00% de tudo que as campanhas contrataram, entre 931.333 fornecedores no país.
+Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou 19,00% de tudo que as campanhas contrataram, entre 932.009 fornecedores no país.
 
-O primeiro colocado atendeu 8.418 candidatos.
+O primeiro colocado atendeu 8.424 candidatos.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-18 03:25:15. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 18/12/2026 às 03:31.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-18 09:06:58. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 18/12/2026 às 09:14.
 
 ## WhatsApp, mensagem curta para grupos e status
 
