@@ -4,18 +4,18 @@
 
 R$ 7,04 bi já entraram nas campanhas de 2026. E 78,77% disso é dinheiro público.
 
-As campanhas declararam R$ 7.035.914.841,37 de receita, vindos de 20.989 candidaturas.
+As campanhas declararam R$ 7.035.918.771,37 de receita, vindos de 20.989 candidaturas.
 
 Desse total, R$ 4,92 bi são do Fundo Especial de Financiamento de Campanha e R$ 621,5 mi do Fundo Partidário: os dois saem do Orçamento da União.
 
 Doação de pessoa física responde por 12,15% e o dinheiro do próprio candidato, por 2,98%.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-21 03:04:21. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-21 05:15:54. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 21/12/2026 às 03:10.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 21/12/2026 às 05:21.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -36,7 +36,7 @@ nenhum: por isso a imagem leva o código, e a bio precisa estar com este endere�
 
 R$ 7,04 bi já entraram nas campanhas de 2026. E 78,77% disso é dinheiro público.
 
-As campanhas declararam R$ 7.035.914.841,37 de receita, vindos de 20.989 candidaturas.
+As campanhas declararam R$ 7.035.918.771,37 de receita, vindos de 20.989 candidaturas.
 
 Desse total, R$ 4,92 bi são do Fundo Especial de Financiamento de Campanha e R$ 621,5 mi do Fundo Partidário: os dois saem do Orçamento da União.
 
@@ -44,7 +44,7 @@ Doação de pessoa física responde por 12,15% e o dinheiro do próprio candidat
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-21 03:04:21. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 21/12/2026 às 03:10.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-21 05:15:54. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 21/12/2026 às 05:21.
 
 ## WhatsApp, mensagem curta para grupos e status
 
