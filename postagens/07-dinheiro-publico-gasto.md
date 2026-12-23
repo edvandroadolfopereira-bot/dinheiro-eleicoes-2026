@@ -8,16 +8,16 @@ Gasto final já pago, sem a transferência entre partido e candidato, que contar
 
 Publicidade por materiais impressos: R$ 110,5 mi.
 Serviços prestados por terceiros: R$ 93,3 mi.
-Atividades de militância e mobilização de rua: R$ 88,6 mi.
+Atividades de militância e mobilização de rua: R$ 88,7 mi.
 Despesas com pessoal: R$ 63,2 mi.
 Despesa com Impulsionamento de Conteúdos: R$ 60,3 mi.
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-22 19:14:14. Prestação de contas parcial, atualizada diariamente pelo TSE.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-23 12:25:06. Prestação de contas parcial, atualizada diariamente pelo TSE.
 
 Painel completo, com o mapa interativo e todos os dados para baixar: LINK NA BIO.
 Ou aponte a câmera para o código no fim da imagem.
 
-Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 22/12/2026 às 19:19.
+Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 23/12/2026 às 12:32.
 @edvandroadolfo  |  @gruponomos
 
 #eleicoes2026 #contaspublicas #periciacontabil #transparencia
@@ -42,13 +42,13 @@ Gasto final já pago, sem a transferência entre partido e candidato, que contar
 
 Publicidade por materiais impressos: R$ 110,5 mi.
 Serviços prestados por terceiros: R$ 93,3 mi.
-Atividades de militância e mobilização de rua: R$ 88,6 mi.
+Atividades de militância e mobilização de rua: R$ 88,7 mi.
 Despesas com pessoal: R$ 63,2 mi.
 Despesa com Impulsionamento de Conteúdos: R$ 60,3 mi.
 
 Painel interativo, com mapa do Brasil por estado, tabelas e o parecer técnico completo: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
-Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-22 19:14:14. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 22/12/2026 às 19:19.
+Fonte: TSE, dados abertos das Eleições Gerais de 2026, extração de 2026-12-23 12:25:06. Prestação de contas parcial, atualizada diariamente pelo TSE. Levantamento e apuração: EDVANDRO ADOLFO PEREIRA, perito judicial contábil. Publicado em 23/12/2026 às 12:32.
 
 ## WhatsApp, mensagem curta para grupos e status
 
