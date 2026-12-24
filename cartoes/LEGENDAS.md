@@ -1,17 +1,17 @@
 # Legendas prontas para a postagem
 
-Extracao do TSE: 2026-12-23 13:08:52 | Publicado em: 23/12/2026 as 13:15 | Autoria: EDVANDRO ADOLFO PEREIRA
+Extracao do TSE: 2026-12-24 09:29:51 | Publicado em: 24/12/2026 as 09:42 | Autoria: EDVANDRO ADOLFO PEREIRA
 
 ## Legenda do carrossel
 
 O DINHEIRO DAS ELEICOES 2026 E QUEM SAO OS SEUS BENEFICIARIOS
 Pela visao de um perito judicial contabil
 
-De cada R$ 100 que entraram nas campanhas deste ano, R$ 78,77 sairam do
+De cada R$ 100 que entraram nas campanhas deste ano, R$ 78,76 sairam do
 bolso do contribuinte. Veja quem recebe.
 
-As campanhas declararam R$ 7.036.003.357,04 de receita ate 2026-12-22.
-Desse total, R$ 5,54 bi (78,77%) e dinheiro publico: FEFC
+As campanhas declararam R$ 7.036.145.639,50 de receita ate 2026-12-23.
+Desse total, R$ 5,54 bi (78,76%) e dinheiro publico: FEFC
 R$ 4,92 bi (69,93%) mais Fundo Partidario R$ 621,5 mi
 (8,83%).
 
@@ -22,12 +22,12 @@ Os 100 maiores fornecedores ficam com R$ 1,28 bi, ou
 18,99% de tudo que foi contratado.
 
 Fonte: Tribunal Superior Eleitoral, dados abertos das Eleicoes Gerais de 2026, extracao de
-2026-12-23 13:08:52. A prestacao de contas e parcial e muda todo dia.
+2026-12-24 09:29:51. A prestacao de contas e parcial e muda todo dia.
 
 Dados completos para baixar: https://edvandroadolfopereira-bot.github.io/dinheiro-eleicoes-2026/
 
 Levantamento, apuracao e organizacao: EDVANDRO ADOLFO PEREIRA, perito judicial contabil.
-Publicado em 23/12/2026 as 13:15. @edvandroadolfo | @gruponomos
+Publicado em 24/12/2026 as 09:42. @edvandroadolfo | @gruponomos
 
 #eleicoes2026 #transparencia #dadosabertos #contaspublicas #fundoeleitoral #TSE
 #jornalismodedados #fiscalizacao #democracia #dinheiropublico
